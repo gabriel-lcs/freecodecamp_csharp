@@ -1,0 +1,15 @@
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/bin/Debug/net10.0/FinanceControl.Application.deps.json
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/bin/Debug/net10.0/FinanceControl.Application.dll
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/bin/Debug/net10.0/FinanceControl.Application.pdb
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/bin/Debug/net10.0/FinanceControl.Domain.dll
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/bin/Debug/net10.0/FinanceControl.Domain.pdb
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/obj/Debug/net10.0/FinanceControl.Application.csproj.AssemblyReference.cache
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/obj/Debug/net10.0/FinanceControl.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/obj/Debug/net10.0/FinanceControl.Application.AssemblyInfoInputs.cache
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/obj/Debug/net10.0/FinanceControl.Application.AssemblyInfo.cs
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/obj/Debug/net10.0/FinanceControl.Application.csproj.CoreCompileInputs.cache
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/obj/Debug/net10.0/FinanceC.699E4819.Up2Date
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/obj/Debug/net10.0/FinanceControl.Application.dll
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/obj/Debug/net10.0/refint/FinanceControl.Application.dll
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/obj/Debug/net10.0/FinanceControl.Application.pdb
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Application/obj/Debug/net10.0/ref/FinanceControl.Application.dll

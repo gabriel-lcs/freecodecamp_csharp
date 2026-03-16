@@ -1,0 +1,57 @@
+@page
+@model ExpensesIndexModel
+@{
+    ViewData["Title"] = "Despesas";
+}
+
+<h1>Despesas</h1>
+
+<p>
+    <a href="/Expenses/Create" class="btn btn-primary">Nova Despesa</a>
+</p>
+
+@if (Model.Expenses.Any())
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Data</th>
+                <th>Descrição</th>
+                <th>Categoria</th>
+                <th class="text-end">Valor</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.Expenses)
+            {
+                <tr>
+                    <td>@item.Date.ToString("dd/MM/yyyy")</td>
+                    <td>@item.Description</td>
+                    <td>@item.Category</td>
+                    <td class="text-end">R$ @item.Amount.ToString("N2")</td>
+                    <td>
+                        <a href="/Expenses/Edit?id=@item.Id" class="btn btn-sm btn-warning">Editar</a>
+                        <form method="post" style="display:inline;" asp-page-handler="Delete" asp-route-id="@item.Id">
+                            <button type="submit" class="btn btn-sm btn-danger" 
+                                    onclick="return confirm('Tem certeza que deseja excluir?')">
+                                Excluir
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+        <tfoot>
+            <tr>
+                <th colspan="3" class="text-end">Total:</th>
+                <th class="text-end">R$ @Model.Expenses.Sum(e => e.Amount).ToString("N2")</th>
+                <th></th>
+            </tr>
+        </tfoot>
+    </table>
+}
+else
+{
+    <p>Nenhuma despesa cadastrada.</p>
+}

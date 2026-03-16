@@ -1,0 +1,14 @@
+/home/gaweb/Programas/programas-estagio/c#/obj/Debug/net10.0/c#.GeneratedMSBuildEditorConfig.editorconfig
+/home/gaweb/Programas/programas-estagio/c#/obj/Debug/net10.0/c#.AssemblyInfoInputs.cache
+/home/gaweb/Programas/programas-estagio/c#/obj/Debug/net10.0/c#.AssemblyInfo.cs
+/home/gaweb/Programas/programas-estagio/c#/obj/Debug/net10.0/c#.csproj.CoreCompileInputs.cache
+/home/gaweb/Programas/programas-estagio/c#/bin/Debug/net10.0/c#
+/home/gaweb/Programas/programas-estagio/c#/bin/Debug/net10.0/c#.deps.json
+/home/gaweb/Programas/programas-estagio/c#/bin/Debug/net10.0/c#.runtimeconfig.json
+/home/gaweb/Programas/programas-estagio/c#/bin/Debug/net10.0/c#.dll
+/home/gaweb/Programas/programas-estagio/c#/bin/Debug/net10.0/c#.pdb
+/home/gaweb/Programas/programas-estagio/c#/obj/Debug/net10.0/c#.dll
+/home/gaweb/Programas/programas-estagio/c#/obj/Debug/net10.0/refint/c#.dll
+/home/gaweb/Programas/programas-estagio/c#/obj/Debug/net10.0/c#.pdb
+/home/gaweb/Programas/programas-estagio/c#/obj/Debug/net10.0/c#.genruntimeconfig.cache
+/home/gaweb/Programas/programas-estagio/c#/obj/Debug/net10.0/ref/c#.dll

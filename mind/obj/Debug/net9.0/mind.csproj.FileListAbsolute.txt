@@ -1,0 +1,14 @@
+/home/gaweb/Programas/programas-estagio/mind/bin/Debug/net9.0/mind
+/home/gaweb/Programas/programas-estagio/mind/bin/Debug/net9.0/mind.deps.json
+/home/gaweb/Programas/programas-estagio/mind/bin/Debug/net9.0/mind.runtimeconfig.json
+/home/gaweb/Programas/programas-estagio/mind/bin/Debug/net9.0/mind.dll
+/home/gaweb/Programas/programas-estagio/mind/bin/Debug/net9.0/mind.pdb
+/home/gaweb/Programas/programas-estagio/mind/obj/Debug/net9.0/mind.GeneratedMSBuildEditorConfig.editorconfig
+/home/gaweb/Programas/programas-estagio/mind/obj/Debug/net9.0/mind.AssemblyInfoInputs.cache
+/home/gaweb/Programas/programas-estagio/mind/obj/Debug/net9.0/mind.AssemblyInfo.cs
+/home/gaweb/Programas/programas-estagio/mind/obj/Debug/net9.0/mind.csproj.CoreCompileInputs.cache
+/home/gaweb/Programas/programas-estagio/mind/obj/Debug/net9.0/mind.dll
+/home/gaweb/Programas/programas-estagio/mind/obj/Debug/net9.0/refint/mind.dll
+/home/gaweb/Programas/programas-estagio/mind/obj/Debug/net9.0/mind.pdb
+/home/gaweb/Programas/programas-estagio/mind/obj/Debug/net9.0/mind.genruntimeconfig.cache
+/home/gaweb/Programas/programas-estagio/mind/obj/Debug/net9.0/ref/mind.dll

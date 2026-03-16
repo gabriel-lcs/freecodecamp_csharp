@@ -1,0 +1,11 @@
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Domain/bin/Debug/net10.0/FinanceControl.Domain.deps.json
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Domain/bin/Debug/net10.0/FinanceControl.Domain.dll
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Domain/bin/Debug/net10.0/FinanceControl.Domain.pdb
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Domain/obj/Debug/net10.0/FinanceControl.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Domain/obj/Debug/net10.0/FinanceControl.Domain.AssemblyInfoInputs.cache
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Domain/obj/Debug/net10.0/FinanceControl.Domain.AssemblyInfo.cs
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Domain/obj/Debug/net10.0/FinanceControl.Domain.csproj.CoreCompileInputs.cache
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Domain/obj/Debug/net10.0/FinanceControl.Domain.dll
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Domain/obj/Debug/net10.0/refint/FinanceControl.Domain.dll
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Domain/obj/Debug/net10.0/FinanceControl.Domain.pdb
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Domain/obj/Debug/net10.0/ref/FinanceControl.Domain.dll

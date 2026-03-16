@@ -1,0 +1,5 @@
+namespace ExpenseTracker.Domain.Interfaces;
+public interface IUnitOfWork
+{
+    Task<int> CommitAsync();
+}

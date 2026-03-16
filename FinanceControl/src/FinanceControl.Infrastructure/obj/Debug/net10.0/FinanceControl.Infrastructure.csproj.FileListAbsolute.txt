@@ -1,0 +1,17 @@
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/bin/Debug/net10.0/FinanceControl.Infrastructure.deps.json
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/bin/Debug/net10.0/FinanceControl.Infrastructure.runtimeconfig.json
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/bin/Debug/net10.0/FinanceControl.Infrastructure.dll
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/bin/Debug/net10.0/FinanceControl.Infrastructure.pdb
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/bin/Debug/net10.0/FinanceControl.Domain.dll
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/bin/Debug/net10.0/FinanceControl.Domain.pdb
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/obj/Debug/net10.0/FinanceControl.Infrastructure.csproj.AssemblyReference.cache
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/obj/Debug/net10.0/FinanceControl.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/obj/Debug/net10.0/FinanceControl.Infrastructure.AssemblyInfoInputs.cache
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/obj/Debug/net10.0/FinanceControl.Infrastructure.AssemblyInfo.cs
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/obj/Debug/net10.0/FinanceControl.Infrastructure.csproj.CoreCompileInputs.cache
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/obj/Debug/net10.0/FinanceC.6FBE02E6.Up2Date
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/obj/Debug/net10.0/FinanceControl.Infrastructure.dll
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/obj/Debug/net10.0/refint/FinanceControl.Infrastructure.dll
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/obj/Debug/net10.0/FinanceControl.Infrastructure.pdb
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/obj/Debug/net10.0/FinanceControl.Infrastructure.genruntimeconfig.cache
+/home/gaweb/Programas/programas-estagio/FinanceControl/src/FinanceControl.Infrastructure/obj/Debug/net10.0/ref/FinanceControl.Infrastructure.dll
